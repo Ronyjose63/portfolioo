@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <radialGradient id="aiCore" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="#070709"/>
+  <circle cx="400" cy="240" r="220" fill="url(#aiCore)"/>
+  <!-- Orbital Rings -->
+  <circle cx="400" cy="240" r="158" stroke="#FFFFFF" stroke-opacity="0.12" stroke-dasharray="6 8"/>
+  <circle cx="400" cy="240" r="118" stroke="#FFFFFF" stroke-opacity="0.22"/>
+  <ellipse cx="400" cy="240" rx="188" ry="64" transform="rotate(-24 400 240)" stroke="#FFFFFF" stroke-opacity="0.2"/>
+  <ellipse cx="400" cy="240" rx="188" ry="64" transform="rotate(24 400 240)" stroke="#FFFFFF" stroke-opacity="0.15"/>
+  <!-- Core Sphere -->
+  <circle cx="400" cy="240" r="54" fill="#111114" stroke="#FFFFFF" stroke-opacity="0.65" stroke-width="1.5"/>
+  <!-- Audio / Neural Waveform -->
+  <g stroke="#FFFFFF" stroke-width="3" stroke-linecap="round">
+    <line x1="376" y1="234" x2="376" y2="246"/>
+    <line x1="388" y1="222" x2="388" y2="258"/>
+    <line x1="400" y1="212" x2="400" y2="268"/>
+    <line x1="412" y1="224" x2="412" y2="256"/>
+    <line x1="424" y1="233" x2="424" y2="247"/>
+  </g>
+  <!-- Floating Prompt Pill -->
+  <rect x="235" y="408" width="330" height="40" rx="20" fill="#121216" stroke="#FFFFFF" stroke-opacity="0.22"/>
+  <circle cx="262" cy="428" r="7" fill="#FFFFFF"/>
+  <rect x="282" y="424" width="188" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.5"/>
+  <circle cx="540" cy="428" r="11" fill="#FFFFFF" fill-opacity="0.15"/>
+  <path d="M536 428H544M540 424L544 428L540 432" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

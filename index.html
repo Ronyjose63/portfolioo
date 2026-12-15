@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rony Jose — Software Developer, AI Enthusiast &amp; Aspiring Entrepreneur</title>
+  <meta name="description" content="Personal portfolio of Rony Jose — B.Tech Information Technology student at Viswajyothi College of Engineering and Technology, Kerala, India. Building Technology. Creating Impact.">
+  <meta name="keywords" content="Rony Jose, Software Developer, AI Enthusiast, Aspiring Entrepreneur, B.Tech IT, Viswajyothi College of Engineering and Technology, Kerala, Portfolio">
+  <meta name="author" content="Rony Jose">
+
+  <!-- Open Graph / Social SEO -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Rony Jose — Building Technology. Creating Impact.">
+  <meta property="og:description" content="Portfolio of Rony Jose: Software Developer, AI Enthusiast, and Aspiring Entrepreneur from Kerala, India.">
+  <meta property="og:image" content="assets/images/portrait.jpg">
+  <meta name="theme-color" content="#060607">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+
+  <!-- Typography: Syne (Display), Inter (UI/Body), JetBrains Mono (Technical Meta) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Skip Link for Accessibility -->
+  <a class="skip-link" href="#home">Skip to main content</a>
+
+  <!-- Custom Desktop Precision Cursor -->
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true">
+    <span class="cursor-label" id="cursorLabel"></span>
+  </div>
+
+  <!-- Cinematic Loading Screen -->
+  <div class="preloader" id="preloader" role="status" aria-label="Loading portfolio">
+    <div class="preloader__inner">
+      <svg class="preloader__logo" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+        <rect x="6" y="6" width="108" height="108" rx="28" class="logo-frame" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M30 82V38H49C57.5 38 62.5 42.6 62.5 50.2C62.5 56.2 59 60.4 53 62L64 82H55L44.8 63H37.5V82H30ZM37.5 56.2H48.2C52.8 56.2 55 54 55 50.3C55 46.6 52.8 44.4 48.2 44.4H37.5V56.2Z" class="logo-path" stroke="currentColor" stroke-width="2"/>
+        <path d="M84 38V68C84 77.2 78.6 82.6 69.5 82.6C66.4 82.6 63.8 82 61.6 80.9L63.8 74.6C65.5 75.4 67.2 75.8 68.9 75.8C73.7 75.8 76.2 73 76.2 67.6V38H84Z" class="logo-path" stroke="currentColor" stroke-width="2"/>
+        <circle cx="88" cy="79" r="3.5" class="logo-dot" fill="currentColor"/>
+      </svg>
+      <div class="preloader__meta">
+        <span class="preloader__brand">RONY JOSE</span>
+        <span class="preloader__percent" id="preloaderPercent">00%</span>
+      </div>
+      <div class="preloader__bar">
+        <div class="preloader__progress" id="preloaderProgress"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Section Transition Curtain -->
+  <div class="page-transition" id="pageTransition" aria-hidden="true"></div>
+
+  <!-- Top Scroll Progress -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Minimal Glassmorphic Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header__inner">
+      <a href="#home" class="brand-logo" aria-label="Rony Jose Home" data-nav-link>
+        <svg class="rj-monogram" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <rect x="2" y="2" width="60" height="60" rx="16" stroke="currentColor" stroke-opacity="0.28" stroke-width="1.5"/>
+          <path d="M16 45V19H27.5C32.5 19 35.5 21.8 35.5 26.2C35.5 29.8 33.4 32.3 29.8 33.2L36.5 45H31.2L25.1 33.8H20.4V45H16ZM20.4 29.9H27C29.8 29.9 31.1 28.6 31.1 26.4C31.1 24.2 29.8 22.9 27 22.9H20.4V29.9Z" fill="currentColor"/>
+          <path d="M47 19V36.8C47 42.3 43.8 45.4 38.4 45.4C36.6 45.4 35.1 45.1 33.8 44.4L35.1 40.7C36.1 41.2 37.1 41.4 38.1 41.4C41 41.4 42.5 39.8 42.5 36.6V19H47Z" fill="currentColor"/>
+          <circle cx="49" cy="43" r="2.2" fill="currentColor"/>
+        </svg>
+        <span class="brand-logo__text">RONY JOSE</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a href="#about" class="nav-link" data-nav-link>About</a>
+        <a href="#skills" class="nav-link" data-nav-link>Skills</a>
+        <a href="#projects" class="nav-link" data-nav-link>Projects</a>
+        <a href="#entrepreneurship" class="nav-link" data-nav-link>Ventures</a>
+        <a href="#journey" class="nav-link" data-nav-link>Journey</a>
+        <a href="#certificates" class="nav-link" data-nav-link>Certificates</a>
+        <a href="#gallery" class="nav-link" data-nav-link>Gallery</a>
+        <a href="#contact" class="nav-link" data-nav-link>Contact</a>
+      </nav>
+
+      <div class="header__actions">
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="Toggle light and dark theme" title="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Full-Screen Glass Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer__inner">
+      <nav class="mobile-nav" aria-label="Mobile navigation">
+        <a href="#home" class="mobile-nav__link" data-nav-link><span>00</span> Home</a>
+        <a href="#about" class="mobile-nav__link" data-nav-link><span>01</span> About Me</a>
+        <a href="#skills" class="mobile-nav__link" data-nav-link><span>02</span> My Skills</a>
+        <a href="#projects" class="mobile-nav__link" data-nav-link><span>03</span> My Projects</a>
+        <a href="#entrepreneurship" class="mobile-nav__link" data-nav-link><span>04</span> Entrepreneurial Journey</a>
+        <a href="#journey" class="mobile-nav__link" data-nav-link><span>05</span> My Journey</a>
+        <a href="#certificates" class="mobile-nav__link" data-nav-link><span>06</span> Achievements &amp; Certificates</a>
+        <a href="#gallery" class="mobile-nav__link" data-nav-link><span>07</span> Personal Gallery</a>
+        <a href="#contact" class="mobile-nav__link" data-nav-link><span>08</span> Contact</a>
+      </nav>
+      <div class="mobile-drawer__footer" id="mobileDrawerSocials"></div>
+    </div>
+  </div>
+
+  <main id="mainContent">
+    <!-- 1. HOME / HERO SECTION -->
+    <section id="home" class="hero section">
+      <div class="hero__ambient" aria-hidden="true">
+        <div class="ambient-grid"></div>
+        <div class="ambient-glow"></div>
+      </div>
+
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <div class="hero__eyebrow reveal-hero">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="heroLocationMeta">B.Tech Information Technology · Kerala, India</span>
+          </div>
+
+          <h1 class="hero__title reveal-hero" id="heroName">RONY JOSE.</h1>
+
+          <p class="hero__tagline reveal-hero" id="heroTagline">Building Technology. Creating Impact.</p>
+
+          <div class="hero__intro reveal-hero">
+            <p class="hero__roles">
+              <span class="roles-prefix">Identity //</span>
+              <span class="role-rotator" id="roleRotator">Software Developer</span>
+            </p>
+            <p class="hero__lead" id="heroCollegeLine">
+              Information Technology undergraduate at Viswajyothi College of Engineering and Technology—crafting refined software, AI-driven concepts, and purposeful digital ventures.
+            </p>
+          </div>
+
+          <div class="hero__actions reveal-hero">
+            <a href="assets/resume/Rony_Jose_Resume.pdf" download="Rony_Jose_Resume.pdf" class="btn btn-primary magnetic" id="resumeDownloadBtn" data-cursor="DOWNLOAD">
+              <span>Download Resume</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/>
+              </svg>
+            </a>
+            <a href="#projects" class="btn btn-secondary magnetic" data-nav-link data-cursor="EXPLORE">
+              <span>Explore Work</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M5 12h14m-6-6l6 6-6 6"/>
+              </svg>
+            </a>
+          </div>
+
+          <div class="hero__socials reveal-hero" id="heroSocials" aria-label="Social media links"></div>
+        </div>
+
+        <div class="hero__portrait-wrap reveal-hero">
+          <div class="portrait-frame glass-card spotlight-card" data-cursor="RONY">
+            <div class="portrait-frame__badge">
+              <span class="mono">PROFILE // 01</span>
+              <span class="mono" id="portraitRoleBadge">IT · AI · VENTURES</span>
+            </div>
+            <div class="portrait-media">
+              <img src="assets/images/portrait.jpg" alt="Monochrome studio portrait placeholder for Rony Jose" id="heroPortrait" loading="eager">
+            </div>
+            <div class="portrait-frame__caption">
+              <div>
+                <p class="caption-title">Rony Jose</p>
+                <p class="caption-sub" id="portraitSub">Viswajyothi College of Eng. &amp; Tech</p>
+              </div>
+              <span class="caption-tag mono">KERALA, IN</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="Scroll to About section" data-nav-link>
+        <span class="mono">SCROLL</span>
+        <span class="scroll-cue__line"></span>
+      </a>
+    </section>
+
+    <!-- 2. ABOUT ME SECTION -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-index mono">01 // ABOUT ME</span>
+          <h2 class="section-title" id="aboutHeadline">Engineering thoughtful software with a founder’s lens.</h2>
+        </div>
+
+        <div class="about-bento">
+          <article class="bento-card bento-card--large glass-card spotlight-card reveal-up">
+            <div class="bento-card__meta mono">BIOGRAPHY &amp; BACKGROUND</div>
+            <p class="about-lead" id="aboutLead"></p>
+            <div class="about-body" id="aboutParagraphs"></div>
+            <div class="about-identity-pills" id="aboutFacts"></div>
+          </article>
+
+          <article class="bento-card glass-card spotlight-card reveal-up">
+            <div class="bento-card__meta mono">PERSONAL VISION</div>
+            <h3 class="bento-card__title" id="aboutVisionTitle">Personal Vision</h3>
+            <p class="bento-card__text" id="aboutVisionText"></p>
+          </article>
+
+          <article class="bento-card glass-card spotlight-card reveal-up">
+            <div class="bento-card__meta mono">CAREER GOALS</div>
+            <h3 class="bento-card__title" id="aboutGoalsTitle">Career Goals</h3>
+            <p class="bento-card__text" id="aboutGoalsText"></p>
+          </article>
+
+          <article class="bento-card bento-card--wide glass-card spotlight-card reveal-up">
+            <div class="bento-card__meta mono">FOCUS &amp; INTERESTS</div>
+            <h3 class="bento-card__title" id="aboutInterestsTitle">Core Interests</h3>
+            <ul class="interest-grid" id="aboutInterestsList"></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. MY SKILLS SECTION -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header section-header--split reveal-up">
+          <div>
+            <span class="section-index mono">02 // TECHNICAL STACK</span>
+            <h2 class="section-title">Capabilities &amp; Craft.</h2>
+          </div>
+          <div class="filter-pills" id="skillFilters" role="tablist" aria-label="Filter skills by category"></div>
+        </div>
+
+        <div class="skills-grid" id="skillsGrid"></div>
+      </div>
+    </section>
+
+    <!-- 4. MY PROJECTS SECTION -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header section-header--split reveal-up">
+          <div>
+            <span class="section-index mono">03 // SELECTED WORK</span>
+            <h2 class="section-title">Projects &amp; Concepts.</h2>
+          </div>
+          <p class="section-subtitle">Click any card to inspect architecture, problem framing, and technologies.</p>
+        </div>
+
+        <div class="projects-bento" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <!-- 5. ENTREPRENEURIAL JOURNEY SECTION -->
+    <section id="entrepreneurship" class="section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-index mono">04 // ENTREPRENEURIAL JOURNEY</span>
+          <h2 class="section-title" id="ventureHeadline">Thinking beyond code: building products that matter.</h2>
+        </div>
+
+        <div class="venture-layout">
+          <article class="venture-manifesto glass-card spotlight-card reveal-up">
+            <div class="bento-card__meta mono">FOUNDER PERSPECTIVE</div>
+            <p class="venture-intro" id="ventureIntro"></p>
+            <p class="venture-narrative" id="ventureNarrative"></p>
+            <div class="venture-tags">
+              <span class="tag-pill">Startups</span>
+              <span class="tag-pill">Product Innovation</span>
+              <span class="tag-pill">Tech Leadership</span>
+              <span class="tag-pill">Real-World Systems</span>
+            </div>
+          </article>
+
+          <div class="venture-pillars" id="venturePillars"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. MY JOURNEY SECTION -->
+    <section id="journey" class="section">
+      <div class="container">
+        <div class="section-header section-header--split reveal-up">
+          <div>
+            <span class="section-index mono">05 // CHRONOLOGY</span>
+            <h2 class="section-title">My Journey.</h2>
+          </div>
+          <div class="filter-pills" id="journeyFilters" role="tablist" aria-label="Filter journey milestones"></div>
+        </div>
+
+        <div class="timeline" id="journeyTimeline">
+          <div class="timeline__rail" aria-hidden="true">
+            <div class="timeline__rail-fill" id="timelineRailFill"></div>
+          </div>
+          <div class="timeline__items" id="timelineItems"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. ACHIEVEMENTS AND CERTIFICATES SECTION -->
+    <section id="certificates" class="section">
+      <div class="container">
+        <div class="section-header section-header--split reveal-up">
+          <div>
+            <span class="section-index mono">06 // CREDENTIALS</span>
+            <h2 class="section-title">Achievements &amp; Certificates.</h2>
+          </div>
+          <p class="section-subtitle">Click any certificate to enlarge. Placeholder templates can be swapped with official scans in <code class="inline-code">js/data.js</code>.</p>
+        </div>
+
+        <div class="certificates-grid" id="certificatesGrid"></div>
+      </div>
+    </section>
+
+    <!-- 8. PERSONAL GALLERY SECTION -->
+    <section id="gallery" class="section">
+      <div class="container">
+        <div class="section-header section-header--split reveal-up">
+          <div>
+            <span class="section-index mono">07 // VISUAL ARCHIVE</span>
+            <h2 class="section-title">Personal Gallery.</h2>
+          </div>
+          <div class="filter-pills" id="galleryFilters" role="tablist" aria-label="Filter gallery photos"></div>
+        </div>
+
+        <div class="gallery-bento" id="galleryGrid"></div>
+      </div>
+    </section>
+
+    <!-- 9. CONTACT SECTION -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-index mono">08 // GET IN TOUCH</span>
+          <h2 class="section-title">Let’s Build Something Meaningful.</h2>
+        </div>
+
+        <div class="contact-layout">
+          <div class="contact-channels reveal-up">
+            <div class="bento-card glass-card spotlight-card contact-direct">
+              <div class="bento-card__meta mono">DIRECT CHANNELS</div>
+              <h3 class="contact-direct__heading">Open to software projects, AI collaborations, and startup conversations.</h3>
+
+              <div class="email-copy-box">
+                <div>
+                  <span class="mono email-label">PRIMARY EMAIL</span>
+                  <p class="email-value" id="contactEmailText">ronyjose6364@gmail.com</p>
+                </div>
+                <button type="button" class="btn-icon-copy" id="copyEmailBtn" aria-label="Copy email address" data-cursor="COPY">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                    <rect x="9" y="9" width="13" height="13" rx="2"/>
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                  </svg>
+                  <span>Copy</span>
+                </button>
+              </div>
+
+              <div class="contact-social-list" id="contactSocialCards"></div>
+            </div>
+          </div>
+
+          <form class="contact-form glass-card spotlight-card reveal-up" id="contactForm" novalidate>
+            <div class="bento-card__meta mono">SEND A MESSAGE</div>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="contactName">Your Name</label>
+                <input type="text" id="contactName" name="name" placeholder="e.g., Alex Thomas" autocomplete="name" required>
+                <span class="field-error" id="errorName" role="alert"></span>
+              </div>
+              <div class="form-field">
+                <label for="contactEmail">Email Address</label>
+                <input type="email" id="contactEmail" name="email" placeholder="you@domain.com" autocomplete="email" required>
+                <span class="field-error" id="errorEmail" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="contactSubject">Subject</label>
+              <input type="text" id="contactSubject" name="subject" placeholder="Project inquiry, collaboration, or hello" required>
+              <span class="field-error" id="errorSubject" role="alert"></span>
+            </div>
+
+            <div class="form-field">
+              <label for="contactMessage">Message</label>
+              <textarea id="contactMessage" name="message" rows="5" placeholder="Tell me about what you're building or how we can collaborate..." required></textarea>
+              <span class="field-error" id="errorMessage" role="alert"></span>
+            </div>
+
+            <div class="form-footer">
+              <button type="submit" class="btn btn-primary magnetic" data-cursor="SEND">
+                <span>Send via Email Client</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/>
+                </svg>
+              </button>
+              <p class="form-note mono">Client-side validated · Opens mailto draft</p>
+            </div>
+            <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 10. FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <svg class="rj-monogram rj-monogram--lg" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <rect x="2" y="2" width="60" height="60" rx="16" stroke="currentColor" stroke-opacity="0.28" stroke-width="1.5"/>
+            <path d="M16 45V19H27.5C32.5 19 35.5 21.8 35.5 26.2C35.5 29.8 33.4 32.3 29.8 33.2L36.5 45H31.2L25.1 33.8H20.4V45H16ZM20.4 29.9H27C29.8 29.9 31.1 28.6 31.1 26.4C31.1 24.2 29.8 22.9 27 22.9H20.4V29.9Z" fill="currentColor"/>
+            <path d="M47 19V36.8C47 42.3 43.8 45.4 38.4 45.4C36.6 45.4 35.1 45.1 33.8 44.4L35.1 40.7C36.1 41.2 37.1 41.4 38.1 41.4C41 41.4 42.5 39.8 42.5 36.6V19H47Z" fill="currentColor"/>
+            <circle cx="49" cy="43" r="2.2" fill="currentColor"/>
+          </svg>
+          <div>
+            <p class="footer__quote">“Designed to innovate. Built to make an impact.”</p>
+            <p class="footer__sub mono">B.Tech IT · Viswajyothi College of Engineering and Technology · Kerala, India</p>
+          </div>
+        </div>
+
+        <button type="button" class="back-to-top magnetic" id="backToTopBtn" aria-label="Back to top" data-cursor="TOP">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M12 19V5m-7 7l7-7 7 7"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copy">&copy; Rony Jose</p>
+        <div class="footer__links" id="footerLinks"></div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- PROJECT DETAIL MODAL -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalProjectTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog--project glass-card">
+      <button type="button" class="modal-close" id="closeProjectModal" aria-label="Close project details" data-cursor="CLOSE">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <path d="M18 6L6 18M6 6l12 12"/>
+        </svg>
+      </button>
+
+      <div class="project-modal__media">
+        <img src="" alt="" id="modalProjectImg">
+      </div>
+
+      <div class="project-modal__body">
+        <div class="project-modal__top">
+          <span class="mono project-modal__index" id="modalProjectMeta"></span>
+          <span class="tag-pill" id="modalProjectStatus"></span>
+        </div>
+        <h3 class="project-modal__title" id="modalProjectTitle"></h3>
+        <p class="project-modal__subtitle" id="modalProjectSubtitle"></p>
+
+        <div class="project-modal__sections">
+          <div class="pm-block">
+            <h4 class="mono">OVERVIEW</h4>
+            <p id="modalProjectSummary"></p>
+          </div>
+          <div class="pm-grid">
+            <div class="pm-block">
+              <h4 class="mono">THE CHALLENGE</h4>
+              <p id="modalProjectProblem"></p>
+            </div>
+            <div class="pm-block">
+              <h4 class="mono">APPROACH &amp; ARCHITECTURE</h4>
+              <p id="modalProjectSolution"></p>
+            </div>
+          </div>
+          <div class="pm-block">
+            <h4 class="mono">KEY HIGHLIGHTS</h4>
+            <ul class="pm-features" id="modalProjectFeatures"></ul>
+          </div>
+          <div class="pm-block">
+            <h4 class="mono">TECHNOLOGIES</h4>
+            <div class="tech-pills" id="modalProjectTech"></div>
+          </div>
+        </div>
+
+        <div class="project-modal__actions" id="modalProjectActions"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- LIGHTBOX MODAL (Certificates & Personal Gallery) -->
+  <div class="modal-backdrop" id="lightboxModal" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog--lightbox glass-card">
+      <button type="button" class="modal-close" id="closeLightboxModal" aria-label="Close enlarged view" data-cursor="CLOSE">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <path d="M18 6L6 18M6 6l12 12"/>
+        </svg>
+      </button>
+
+      <div class="lightbox__stage">
+        <button type="button" class="lightbox__nav lightbox__nav--prev" id="lightboxPrev" aria-label="Previous item" data-cursor="PREV">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M15 18l-6-6 6-6"/>
+          </svg>
+        </button>
+        <div class="lightbox__img-wrap">
+          <img src="" alt="" id="lightboxImg">
+        </div>
+        <button type="button" class="lightbox__nav lightbox__nav--next" id="lightboxNext" aria-label="Next item" data-cursor="NEXT">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M9 18l6-6-6-6"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="lightbox__caption">
+        <div>
+          <span class="mono lightbox__meta" id="lightboxMeta"></span>
+          <h3 class="lightbox__title" id="lightboxTitle"></h3>
+          <p class="lightbox__desc" id="lightboxDesc"></p>
+        </div>
+        <span class="mono lightbox__counter" id="lightboxCounter"></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Scripts -->
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

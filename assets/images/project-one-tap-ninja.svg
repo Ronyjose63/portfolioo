@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#060608"/>
+  <!-- Dynamic Speed Lines -->
+  <g stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="1.5">
+    <line x1="40" y1="360" x2="760" y2="360"/>
+    <line x1="80" y1="150" x2="260" y2="150"/>
+    <line x1="540" y1="120" x2="710" y2="120"/>
+    <line x1="490" y1="205" x2="740" y2="205"/>
+  </g>
+  <!-- Moon / Sun Halo -->
+  <circle cx="585" cy="165" r="78" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.22"/>
+  <!-- Geometric Ninja Silhouette / Dash -->
+  <path d="M210 358L290 250L355 276L275 358H210Z" fill="#FFFFFF" fill-opacity="0.15"/>
+  <path d="M295 270L348 214L402 252L350 308L295 270Z" fill="#FFFFFF"/>
+  <!-- Headband Ribbon -->
+  <path d="M356 218C320 205 270 218 228 202" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+  <path d="M354 226C315 224 275 240 242 232" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="4" stroke-linecap="round"/>
+  <!-- Slash Arc -->
+  <path d="M390 155C468 180 512 246 492 332" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+  <path d="M418 142C498 175 538 248 518 336" stroke="#FFFFFF" stroke-opacity="0.3" stroke-width="2" stroke-linecap="round"/>
+  <!-- One-Tap Pulse Indicator -->
+  <circle cx="620" cy="340" r="36" stroke="#FFFFFF" stroke-opacity="0.25" stroke-dasharray="5 5"/>
+  <circle cx="620" cy="340" r="18" fill="#FFFFFF"/>
+</svg>

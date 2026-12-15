@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0C0C0F"/>
+      <stop offset="100%" stop-color="#050506"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg2)"/>
+  <circle cx="620" cy="140" r="210" fill="#FFFFFF" fill-opacity="0.04"/>
+  <!-- Dashboard Frame -->
+  <rect x="96" y="76" width="608" height="348" rx="20" fill="#101013" stroke="#FFFFFF" stroke-opacity="0.2"/>
+  <line x1="96" y1="128" x2="704" y2="128" stroke="#FFFFFF" stroke-opacity="0.1"/>
+  <circle cx="132" cy="102" r="5" fill="#FFFFFF" fill-opacity="0.5"/>
+  <circle cx="150" cy="102" r="5" fill="#FFFFFF" fill-opacity="0.3"/>
+  <circle cx="168" cy="102" r="5" fill="#FFFFFF" fill-opacity="0.15"/>
+  <rect x="556" y="92" width="120" height="20" rx="10" fill="#FFFFFF" fill-opacity="0.1" stroke="#FFFFFF" stroke-opacity="0.2"/>
+  <!-- Attendance Ring -->
+  <circle cx="222" cy="264" r="76" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="14"/>
+  <circle cx="222" cy="264" r="76" stroke="#FFFFFF" stroke-width="14" stroke-dasharray="385 480" stroke-linecap="round" transform="rotate(-90 222 264)"/>
+  <rect x="192" y="254" width="60" height="14" rx="7" fill="#FFFFFF" fill-opacity="0.9"/>
+  <rect x="202" y="276" width="40" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.35"/>
+  <!-- Student Rows -->
+  <g>
+    <rect x="346" y="168" width="320" height="44" rx="10" fill="#17171B" stroke="#FFFFFF" stroke-opacity="0.14"/>
+    <circle cx="374" cy="190" r="10" fill="#FFFFFF" fill-opacity="0.2"/>
+    <rect x="398" y="185" width="136" height="9" rx="4.5" fill="#FFFFFF" fill-opacity="0.7"/>
+    <rect x="598" y="180" width="48" height="20" rx="10" fill="#FFFFFF"/>
+
+    <rect x="346" y="226" width="320" height="44" rx="10" fill="#141418" stroke="#FFFFFF" stroke-opacity="0.1"/>
+    <circle cx="374" cy="248" r="10" fill="#FFFFFF" fill-opacity="0.16"/>
+    <rect x="398" y="243" width="112" height="9" rx="4.5" fill="#FFFFFF" fill-opacity="0.55"/>
+    <rect x="598" y="238" width="48" height="20" rx="10" fill="#FFFFFF" fill-opacity="0.8"/>
+
+    <rect x="346" y="284" width="320" height="44" rx="10" fill="#141418" stroke="#FFFFFF" stroke-opacity="0.1"/>
+    <circle cx="374" cy="306" r="10" fill="#FFFFFF" fill-opacity="0.12"/>
+    <rect x="398" y="301" width="154" height="9" rx="4.5" fill="#FFFFFF" fill-opacity="0.5"/>
+    <rect x="598" y="296" width="48" height="20" rx="10" stroke="#FFFFFF" stroke-opacity="0.4"/>
+
+    <rect x="346" y="342" width="320" height="44" rx="10" fill="#141418" stroke="#FFFFFF" stroke-opacity="0.1"/>
+    <circle cx="374" cy="364" r="10" fill="#FFFFFF" fill-opacity="0.12"/>
+    <rect x="398" y="359" width="124" height="9" rx="4.5" fill="#FFFFFF" fill-opacity="0.45"/>
+    <rect x="598" y="354" width="48" height="20" rx="10" fill="#FFFFFF" fill-opacity="0.8"/>
+  </g>
+</svg>
